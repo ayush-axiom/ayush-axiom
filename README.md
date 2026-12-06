@@ -26,4 +26,4 @@ I design robotic warehouse and factory automation, from requirement discovery to
 M.Tech Machine Design (CGPA 9.71) and B.Tech Automobile Engineering, KIIT University · SAE India Best Paper Award (prosthetic finger kinematics)
 
 ### 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/ayush-sharma-690649120)
+[LinkedIn](https://www.linkedin.com/in/ayush-sharma-690649120) · [GrabCAD (CAD portfolio)](https://grabcad.com/ayush.sharma-108) · [IEEE paper](https://ieeexplore.ieee.org/document/10157920)
